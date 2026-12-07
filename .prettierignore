@@ -1,0 +1,9 @@
+node_modules
+dist
+tmp
+.npm-cache
+test-results
+Reference
+avenues
+logo
+package-lock.json

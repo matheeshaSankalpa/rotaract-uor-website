@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+# Add the canonical Sitemap URL once the deployment domain is confirmed.
